@@ -1,0 +1,13 @@
+.DS_Store
+
+go-movies/node_modules/
+go-movies/build/
+go-movies/.git-local-backup/
+go-movies/.env.local
+go-movies/.env.development.local
+go-movies/.env.test.local
+go-movies/.env.production.local
+
+go-movies-backend/postgres-data/
+go-movies-backend/.gocache/
+go-movies-backend/api
